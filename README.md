@@ -1,4 +1,4 @@
-# Vaidh - local legal assistant (Applied AI assignment)
+# Vaidh - local legal assistant 
 
 One Streamlit app: file import + OCR/NER (Task 1), Sparse/Dense/Hybrid search with cited answers and a small graph (Task 2),
 a trained passage reranker (Task 3), payment comparison / claim checking / meeting-role model and minutes (Task 4),
