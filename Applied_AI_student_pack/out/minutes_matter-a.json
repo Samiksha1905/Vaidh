@@ -1,0 +1,478 @@
+[
+ {
+  "role": "FACT",
+  "speaker": "Nisha",
+  "text": "This is a preparation meeting about Aster Components and invoice INV-2026-017.",
+  "turn": "M01",
+  "offsets": [
+   247,
+   325
+  ]
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Nisha",
+  "text": "Our purpose is to organise the file, not decide which side is telling the truth.",
+  "turn": "M01",
+  "offsets": [
+   326,
+   406
+  ]
+ },
+ {
+  "role": "FACT",
+  "speaker": "Nisha",
+  "text": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.",
+  "turn": "M01",
+  "offsets": [
+   407,
+   511
+  ]
+ },
+ {
+  "role": "FACT",
+  "speaker": "Nisha",
+  "text": "Neither document includes a court finding resolving that difference.",
+  "turn": "M01",
+  "offsets": [
+   512,
+   580
+  ]
+ },
+ {
+  "role": "FACT",
+  "speaker": "Meera",
+  "text": "The invoice total is INR 480,000.",
+  "turn": "M02",
+  "offsets": [
+   595,
+   628
+  ]
+ },
+ {
+  "role": "DOCUMENT_STATUS",
+  "speaker": "Meera",
+  "text": "I can explain how the finance folder is organised, but I have not checked the bank records myself.",
+  "turn": "M02",
+  "offsets": [
+   629,
+   727
+  ]
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Meera",
+  "text": "Please keep the petition's account separate from the respondent's account.",
+  "turn": "M02",
+  "offsets": [
+   728,
+   802
+  ],
+  "owner": "not stated",
+  "deadline": "not stated"
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Meera",
+  "text": "I do not want our meeting note to turn either assertion into a confirmed payment.",
+  "turn": "M02",
+  "offsets": [
+   803,
+   884
+  ]
+ },
+ {
+  "role": "DEADLINE",
+  "speaker": "Arjun",
+  "text": "The original reply puts the payment on 28 March 2026.",
+  "turn": "M03",
+  "offsets": [
+   899,
+   952
+  ]
+ },
+ {
+  "role": "DEADLINE",
+  "speaker": "Arjun",
+  "text": "The corrected reply puts it on 30 March 2026.",
+  "turn": "M03",
+  "offsets": [
+   953,
+   998
+  ]
+ },
+ {
+  "role": "FACT",
+  "speaker": "Arjun",
+  "text": "Those are different copies of one response, not two independent confirmations.",
+  "turn": "M03",
+  "offsets": [
+   999,
+   1077
+  ]
+ },
+ {
+  "role": "RECOMMENDATION",
+  "speaker": "Arjun",
+  "text": "I suggest keeping both files available so a person opening an older citation can still see the original wording.",
+  "turn": "M03",
+  "offsets": [
+   1078,
+   1190
+  ]
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Nisha",
+  "text": "Agreed.",
+  "turn": "M04",
+  "offsets": [
+   1205,
+   1212
+  ]
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Nisha",
+  "text": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+  "turn": "M04",
+  "offsets": [
+   1213,
+   1358
+  ],
+  "owner": "not stated",
+  "deadline": "not stated"
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Nisha",
+  "text": "We will clearly label the two dates as statements in the relevant copies.",
+  "turn": "M04",
+  "offsets": [
+   1359,
+   1432
+  ],
+  "owner": "not stated",
+  "deadline": "not stated"
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Nisha",
+  "text": "Selecting the correction does not prove that a bank transfer occurred on either date.",
+  "turn": "M04",
+  "offsets": [
+   1433,
+   1518
+  ]
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Meera",
+  "text": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+  "turn": "M05",
+  "offsets": [
+   1533,
+   1645
+  ],
+  "owner": "Meera",
+  "deadline": "10 April 2026"
+ },
+ {
+  "role": "DEADLINE",
+  "speaker": "Meera",
+  "text": "by 10 April 2026.",
+  "turn": "M05",
+  "offsets": [
+   1646,
+   1663
+  ]
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Meera",
+  "text": "If I cannot locate a payment reference, I will report that gap.",
+  "turn": "M05",
+  "offsets": [
+   1664,
+   1727
+  ],
+  "owner": "Meera",
+  "deadline": "not stated"
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Meera",
+  "text": "I will not replace a missing bank record with the date stated in a reply.",
+  "turn": "M05",
+  "offsets": [
+   1728,
+   1801
+  ],
+  "owner": "Meera",
+  "deadline": "not stated"
+ },
+ {
+  "role": "FACT",
+  "speaker": "Arjun",
+  "text": "The petition also mentions a no-dues certificate.",
+  "turn": "M06",
+  "offsets": [
+   1816,
+   1865
+  ]
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Arjun",
+  "text": "For this meeting, that means a document saying no further amount is owed.",
+  "turn": "M06",
+  "offsets": [
+   1866,
+   1939
+  ]
+ },
+ {
+  "role": "FACT",
+  "speaker": "Arjun",
+  "text": "The petition says it was signed under pressure, while the reply calls it voluntary.",
+  "turn": "M06",
+  "offsets": [
+   1940,
+   2023
+  ]
+ },
+ {
+  "role": "RECOMMENDATION",
+  "speaker": "Arjun",
+  "text": "We need research that addresses both possibilities, rather than searching only for material that favours the client.",
+  "turn": "M06",
+  "offsets": [
+   2024,
+   2140
+  ]
+ },
+ {
+  "role": "RISK",
+  "speaker": "Nisha",
+  "text": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.",
+  "turn": "M07",
+  "offsets": [
+   2155,
+   2320
+  ]
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Nisha",
+  "text": "Arjun, please prepare the short note",
+  "turn": "M07",
+  "offsets": [
+   2321,
+   2357
+  ],
+  "owner": "Arjun",
+  "deadline": "11 April 2026"
+ },
+ {
+  "role": "DEADLINE",
+  "speaker": "Nisha",
+  "text": "by 11 April 2026.",
+  "turn": "M07",
+  "offsets": [
+   2358,
+   2375
+  ]
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Nisha",
+  "text": "Link the statements about law to the passages you actually used and mark any unanswered question.",
+  "turn": "M07",
+  "offsets": [
+   2376,
+   2473
+  ]
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Arjun",
+  "text": "I accept that action.",
+  "turn": "M08",
+  "offsets": [
+   2488,
+   2509
+  ],
+  "owner": "Arjun",
+  "deadline": "not stated"
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Arjun",
+  "text": "I will keep the note short and include the source passages, not just case names.",
+  "turn": "M08",
+  "offsets": [
+   2510,
+   2590
+  ],
+  "owner": "Arjun",
+  "deadline": "not stated"
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Arjun",
+  "text": "I will distinguish what a court says from allegations or examples quoted inside a judgment.",
+  "turn": "M08",
+  "offsets": [
+   2591,
+   2682
+  ],
+  "owner": "Arjun",
+  "deadline": "not stated"
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Arjun",
+  "text": "The note will describe the stored sources and will not claim that we have checked every later legal development.",
+  "turn": "M08",
+  "offsets": [
+   2683,
+   2795
+  ]
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Nisha",
+  "text": "We also need someone to ask for a readable copy of the signed no-dues certificate.",
+  "turn": "M09",
+  "offsets": [
+   2810,
+   2892
+  ],
+  "owner": "not stated",
+  "deadline": "not stated"
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Nisha",
+  "text": "I am recording this as an action, but we have not assigned a person or agreed a deadline for it.",
+  "turn": "M09",
+  "offsets": [
+   2893,
+   2989
+  ]
+ },
+ {
+  "role": "DECISION",
+  "speaker": "Nisha",
+  "text": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.",
+  "turn": "M09",
+  "offsets": [
+   2990,
+   3098
+  ]
+ },
+ {
+  "role": "RECOMMENDATION",
+  "speaker": "Meera",
+  "text": "Could we send a demand letter tomorrow?",
+  "turn": "M10",
+  "offsets": [
+   3113,
+   3152
+  ]
+ },
+ {
+  "role": "OTHER",
+  "speaker": "Meera",
+  "text": "That is a suggestion for discussion, not a commitment from me.",
+  "turn": "M10",
+  "offsets": [
+   3153,
+   3215
+  ],
+  "flag": "(revises/limits an earlier proposal: not an active task)"
+ },
+ {
+  "role": "DOCUMENT_STATUS",
+  "speaker": "Meera",
+  "text": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.",
+  "turn": "M10",
+  "offsets": [
+   3216,
+   3334
+  ]
+ },
+ {
+  "role": "RECOMMENDATION",
+  "speaker": "Meera",
+  "text": "I would prefer that the record shows this uncertainty clearly.",
+  "turn": "M10",
+  "offsets": [
+   3335,
+   3397
+  ]
+ },
+ {
+  "role": "DECISION",
+  "speaker": "Nisha",
+  "text": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+  "turn": "M11",
+  "offsets": [
+   3412,
+   3509
+  ],
+  "flag": "(revises/limits an earlier proposal: not an active task)"
+ },
+ {
+  "role": "DECISION",
+  "speaker": "Nisha",
+  "text": "Decision: keep any draft for review until the evidence gaps have been considered.",
+  "turn": "M11",
+  "offsets": [
+   3510,
+   3591
+  ]
+ },
+ {
+  "role": "DECISION",
+  "speaker": "Nisha",
+  "text": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+  "turn": "M11",
+  "offsets": [
+   3592,
+   3708
+  ]
+ },
+ {
+  "role": "ACTION_ITEM",
+  "speaker": "Arjun",
+  "text": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+  "turn": "M12",
+  "offsets": [
+   3723,
+   3827
+  ],
+  "owner": "Arjun",
+  "deadline": "not stated"
+ },
+ {
+  "role": "DECISION",
+  "speaker": "Arjun",
+  "text": "We have not set a deadline for my table update.",
+  "turn": "M12",
+  "offsets": [
+   3828,
+   3875
+  ]
+ },
+ {
+  "role": "DECISION",
+  "speaker": "Arjun",
+  "text": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.",
+  "turn": "M12",
+  "offsets": [
+   3876,
+   4024
+  ]
+ }
+]

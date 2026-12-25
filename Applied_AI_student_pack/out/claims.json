@@ -1,0 +1,59 @@
+{
+ "accuracy": 1.0,
+ "rows": [
+  {
+   "id": "C01",
+   "decision": "supported",
+   "expected": "supported",
+   "reason": "Amounts/dates and wording match; this is a party's assertion, not proof."
+  },
+  {
+   "id": "C02",
+   "decision": "unsupported",
+   "expected": "unsupported",
+   "reason": "Claim says 'court found'; the passage does not show that."
+  },
+  {
+   "id": "C03",
+   "decision": "supported",
+   "expected": "supported",
+   "reason": "Amounts/dates and wording match; this is a party's assertion, not proof."
+  },
+  {
+   "id": "C04",
+   "decision": "unsupported",
+   "expected": "unsupported",
+   "reason": "Not in cited passage: 28 March 2026"
+  },
+  {
+   "id": "C05",
+   "decision": "unsupported",
+   "expected": "unsupported",
+   "reason": "Claim says 'establishes'; the passage does not show that."
+  },
+  {
+   "id": "C06",
+   "decision": "supported",
+   "expected": "supported",
+   "reason": "Amounts/dates and wording match; this is a party's assertion, not proof."
+  },
+  {
+   "id": "C07",
+   "decision": "unsupported",
+   "expected": "unsupported",
+   "reason": "Evidence belongs to another matter; content withheld."
+  },
+  {
+   "id": "C08",
+   "decision": "unsupported",
+   "expected": "unsupported",
+   "reason": "Claim says 'agree'; the passage does not show that."
+  },
+  {
+   "id": "C09",
+   "decision": "unsupported",
+   "expected": "unsupported",
+   "reason": "Not in cited passage: INR 480,000, 28 March 2026"
+  }
+ ]
+}

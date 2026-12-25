@@ -1,0 +1,76 @@
+[
+ {
+  "q": "Q01",
+  "off": {
+   "recall@5": 0.0,
+   "mrr@5": 0.0
+  },
+  "on": {
+   "recall@5": 0.0,
+   "mrr@5": 0.0
+  },
+  "paths": [
+   {
+    "section": "contract:s74",
+    "doc": "sc-796c056cd27c4167",
+    "rel": "mentions",
+    "support": "er property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to' the terms of a contract which expres",
+    "passage": "sc-796c056cd27c4167:1832-2891"
+   },
+   {
+    "section": "contract:s74",
+    "doc": "sc-26aa2adfaf277f30",
+    "rel": "mentions",
+    "support": "he High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" t",
+    "passage": "sc-26aa2adfaf277f30:2665-3715"
+   },
+   {
+    "section": "contract:s74",
+    "doc": "sc-2438a5933b0f5db1",
+    "rel": "mentions",
+    "support": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid ",
+    "passage": "sc-2438a5933b0f5db1:47501-48577"
+   }
+  ]
+ },
+ {
+  "q": "Q04",
+  "off": {
+   "recall@5": 1.0,
+   "mrr@5": 0.5
+  },
+  "on": {
+   "recall@5": 1.0,
+   "mrr@5": 0.5
+  },
+  "paths": [
+   {
+    "section": "arbitration:s11",
+    "doc": "sc-ab2a746e4d3deaf9",
+    "rel": "mentions",
+    "support": "the old Act (Arbitration Act, 1940). This Court held: \"It is necessary to define what exactly the Chief Justice, approached with an application under Section 11 of the Act, is to decide at that stage. Obviously, he has to decide his own jurisdiction in the sense, whether the party making the motion has approached the right High Court. He has to dec",
+    "passage": "sc-ab2a746e4d3deaf9:20826-21825"
+   }
+  ]
+ },
+ {
+  "q": "Q09",
+  "off": {
+   "recall@5": 1.0,
+   "mrr@5": 0.25
+  },
+  "on": {
+   "recall@5": 1.0,
+   "mrr@5": 0.25
+  },
+  "paths": [
+   {
+    "section": "contract:s74",
+    "doc": "statute-contract-extract",
+    "rel": "set_out_in",
+    "support": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is en",
+    "passage": "statute-contract-extract:11352-12335"
+   }
+  ]
+ }
+]
